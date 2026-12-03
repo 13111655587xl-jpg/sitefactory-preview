@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>济康 · 同一内核的三款独立站（演示）</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.6 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f4f2ed; color: #161616; }
+  header { max-width: 1180px; margin: 0 auto; padding: 48px 24px 8px; }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: -.01em; }
+  header p { margin: 0; color: #555; max-width: 760px; }
+  .grid { max-width: 1180px; margin: 0 auto; padding: 28px 24px 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 18px 40px -28px rgba(0,0,0,.35); display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; display: block; border-bottom: 1px solid #eee; }
+  .body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .tag { font-size: 12px; color: #888; }
+  h2 { font-size: 19px; margin: 0; }
+  ul { margin: 0; padding-left: 18px; color: #444; }
+  .langs { display: flex; gap: 8px; margin-top: auto; padding-top: 8px; flex-wrap: wrap; }
+  .langs a { text-decoration: none; padding: 7px 12px; border-radius: 999px; border: 1px solid #222; color: #222; font-weight: 600; font-size: 13px; }
+  .langs a:first-child { background: #222; color: #fff; }
+  footer { max-width: 1180px; margin: 0 auto; padding: 0 24px 48px; color: #777; font-size: 13px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>济康 · 同一个内核，三款完全不同的独立站</h1>
+  <p>三个站共用同一套内核（SEO、结构化数据、来源归因）、同一份事实底稿和同一个询盘数据格式；只有"皮肤"不同。每个站都有英语 / 西班牙语 / 俄语三个版本，每种语言 19 个页面。</p>
+</header>
+<main class="grid">
+  <article class="card">
+    <img src="_preview/foundry.jpg" alt="工业产线风首页截图" />
+    <div class="body">
+      <span class="tag">风格一 · 给分销商、商超自有品牌</span>
+      <h2>工业产线风 Foundry</h2>
+      <ul>
+        <li>首屏：产线视频 + 按额定日产能实时滚动的计数器（天津时间）</li>
+        <li>翻牌式数据板，数字全部来自事实底稿</li>
+        <li>滚动驱动的横向"走产线"：12 个工位实拍</li>
+        <li>询盘表单做成"生产工单"</li>
+      </ul>
+      <div class="langs"><a href="foundry/index.html">English</a><a href="foundry/es/index.html">Español</a><a href="foundry/ru/index.html">Русский</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <img src="_preview/atelier.jpg" alt="杂志编辑风首页截图" />
+    <div class="body">
+      <span class="tag">风格二 · 给药房、口腔诊所渠道的品牌</span>
+      <h2>杂志编辑风 Atelier</h2>
+      <ul>
+        <li>首页像一期杂志：封面、目录、专题、图片随笔</li>
+        <li>页面滚动 = 影片进度条：滚动逐帧播放包装线视频</li>
+        <li>关键数字带脚注来源（对 AI 搜索引用友好）</li>
+        <li>询盘表单是一封"信"，空格处直接填写</li>
+      </ul>
+      <div class="langs"><a href="atelier/index.html">English</a><a href="atelier/es/index.html">Español</a><a href="atelier/ru/index.html">Русский</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <img src="_preview/studio.jpg" alt="潮牌孵化风首页截图" />
+    <div class="body">
+      <span class="tag">风格三 · 给新锐品牌创始人（DTC）</span>
+      <h2>潮牌孵化风 Studio</h2>
+      <ul>
+        <li>首屏：可拖动旋转的 3D 牙膏管，实时改品牌名、颜色、质感</li>
+        <li>设计会跟着询盘一起提交给 CRM</li>
+        <li>可拖拽的产品贴纸墙、拍立得风格的工厂实拍</li>
+      </ul>
+      <div class="langs"><a href="studio/index.html">English</a><a href="studio/es/index.html">Español</a><a href="studio/ru/index.html">Русский</a></div>
+    </div>
+  </article>
+</main>
+<footer>预览版：所有页面已设为禁止搜索引擎收录；表单不会真的发送，提交后会弹窗展示 CRM 将收到的数据。图片里的客户品牌归各品牌方所有，生产线数量、打样天数等数字仍待济康确认，仅供内部演示，请勿公开传播。</footer>
+</body>
+</html>
